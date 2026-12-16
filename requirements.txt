@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+pandas
+numpy
+pyarrow
+duckdb
+yfinance
+pyyaml
+matplotlib
+jupyter
+pytest
+scikit-learn
+scipy
+lightgbm
+mlflow
+statsmodels
+hmmlearn
+arch

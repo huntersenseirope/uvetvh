@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Draft universe: US large-cap, ~10y history. Chosen with hindsight (see DECISIONS.md D-004).
+# Tickers use Yahoo Finance format (BRK-B, not BRK.B).
+start_date: "2016-01-01"
+tickers:
+  technology: [AAPL, MSFT, NVDA, GOOGL, META, AMZN, TSLA, AVGO, ORCL, ADBE, CRM, AMD, INTC, CSCO, QCOM]
+  financials: [JPM, BAC, WFC, GS, MS, V, MA, BRK-B]
+  healthcare: [JNJ, UNH, PFE, LLY, MRK, ABBV]
+  energy: [XOM, CVX, COP]
+  consumer: [WMT, COST, HD, KO, PEP, MCD, NKE, PG, DIS]
+  industrials: [CAT, BA, GE, HON, UPS]
+  other: [VZ, T, NEE, LIN]
